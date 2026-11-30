@@ -35,7 +35,7 @@ Proyecto final de **Programación de Aplicaciones Móviles 1**.
    MAPS_API_KEY=tu_api_key
    ```
    El archivo `local.properties` **no se sube a Git**. Sin key, la app funciona igual, pero los mapas se ven en gris.
-3. Elegir un emulador o dispositivo con Android 13+ y presionar **Run**.
+3. Elegir un emulador o dispositivo con Android 12 o superior y presionar **Run**.
 
 **API:** `https://eventia.jmacboy.dev/api/` (definida en `di/HiltAppModule.kt`, constante `BASE_URL`).
 
@@ -107,8 +107,8 @@ com.example.eventia
 - [x] Sin red al iniciar sesión → mensaje "Sin conexión a Internet" (no se cierra la app).
 - [x] Inscribirse → cupos 997 → 996, "Estás inscrito" y el evento aparece en Perfil > Próximas.
 - [x] Cancelar la inscripción → el evento desaparece del perfil.
-- [ ] Rotación del dispositivo (pendiente de probar en el video).
-- [ ] Evento sin cupos (409) y token inválido (401) (pendiente de probar en el video).
+- [ ] Rotación del dispositivo (pendiente de verificar).
+- [ ] Evento sin cupos (409) y token inválido (401) (pendiente de verificar).
 
 ## Limitaciones conocidas
 
